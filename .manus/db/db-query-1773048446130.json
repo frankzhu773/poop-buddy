@@ -1,0 +1,9 @@
+{
+  "query": "CREATE TABLE `poop_checkins` (\n\t`id` int AUTO_INCREMENT NOT NULL,\n\t`userId` int NOT NULL,\n\t`checkinAt` bigint NOT NULL,\n\t`mood` varchar(16) DEFAULT '💩',\n\t`createdAt` timestamp NOT NULL DEFAULT (now()),\n\tCONSTRAINT `poop_checkins_id` PRIMARY KEY(`id`)\n);\n\nCREATE TABLE `water_checkins` (\n\t`id` int AUTO_INCREMENT NOT NULL,\n\t`userId` int NOT NULL,\n\t`checkinAt` bigint NOT NULL,\n\t`glasses` int NOT NULL DEFAULT 1,\n\t`createdAt` timestamp NOT NULL DEFAULT (now()),\n\tCONSTRAINT `water_checkins_id` PRIMARY KEY(`id`)\n);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user cfmHsC6aGJ6LFq6.root --database UstWsQ86d5rXAu7eBySPAi --execute CREATE TABLE `poop_checkins` (\n\t`id` int AUTO_INCREMENT NOT NULL,\n\t`userId` int NOT NULL,\n\t`checkinAt` bigint NOT NULL,\n\t`mood` varchar(16) DEFAULT '💩',\n\t`createdAt` timestamp NOT NULL DEFAULT (now()),\n\tCONSTRAINT `poop_checkins_id` PRIMARY KEY(`id`)\n);\n\nCREATE TABLE `water_checkins` (\n\t`id` int AUTO_INCREMENT NOT NULL,\n\t`userId` int NOT NULL,\n\t`checkinAt` bigint NOT NULL,\n\t`glasses` int NOT NULL DEFAULT 1,\n\t`createdAt` timestamp NOT NULL DEFAULT (now()),\n\tCONSTRAINT `water_checkins_id` PRIMARY KEY(`id`)\n);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 2099
+}

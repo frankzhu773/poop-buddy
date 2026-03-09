@@ -1,0 +1,17 @@
+{
+  "name": "Poop Buddy",
+  "short_name": "PoopBuddy",
+  "description": "Track your daily poop and water habits with your buddy!",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fef3e2",
+  "theme_color": "#fef3e2",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ]
+}
